@@ -10,13 +10,15 @@
 
 ## About the Project
 
-프로젝트 설명
+개발자의 성장을 도와줄 플랫폼 ‘sfaclog’
 
 ### Features
 
-프로젝트 제공 기능
+기술적인 지식 공유 및 개발 커뮤니티 형성<br/>
+개인블로그 운영 및 개인 포트폴리오 한 곳에 구축 가능<br/>
+‘스팩폴리오'와 연계되어 원하는 프로젝트 구현<br/>
 
-### teamMates
+### TeamMates
 
 | [김민지](https://github.com/minzyee)      | [전재완](https://github.com/wantop1)      | [정혜인](https://github.com/Hyen636)      | [안승지](https://github.com/s-ja)      |
 | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | -------------------------------------- |
@@ -49,6 +51,18 @@
 | [01.15~01.21]() | [01.22~01.28]() | [01.29~02.04]() | [02.05~02.11]() | [02.12~02.18]() |
 
 </div>
+
+### Tech Stacks
+
+- Front-end: Next.js + TypeScript
+- Back-end: 제공되는 API
+- DevOps: Vercel
+- library
+  - formatting / linting: ESLint + Prettier
+  - styling : StyleX
+  - client state management : Redux + Redux Toolkit
+  - server state management : (SWR, React Query, RTK Query)
+  - etc: UI 관련 라이브러리, Lodash, Husky, Lint-Staged
 
 <div align="center">
 
