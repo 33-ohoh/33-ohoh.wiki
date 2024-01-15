@@ -1,9 +1,9 @@
-# [33ohoh](https://github.com/33-ohoh/33-ohoh.wiki/)
+# [33ohoh](https://github.com/33-ohoh/33-ohoh/wiki/)
 
 ## 프로젝트 개요
 
-- [프로젝트 소개](https://github.com/33-ohoh/33-ohoh.wiki/#about-the-project)
-- [팀원 및 역할](https://github.com/33-ohoh/33-ohoh.wiki/#teammates)
+- [프로젝트 소개](https://github.com/33-ohoh/33-ohoh/wiki/#about-the-project)
+- [팀원 및 역할](https://github.com/33-ohoh/33-ohoh/wiki/#teammates)
 
 ## 개발 문서
 
