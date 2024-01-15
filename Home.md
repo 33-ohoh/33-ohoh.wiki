@@ -21,7 +21,7 @@
 | [김민지](https://github.com/minzyee)      | [전재완](https://github.com/wantop1)      | [정혜인](https://github.com/Hyen636)      | [안승지](https://github.com/s-ja)      |
 | ----------------------------------------- | ----------------------------------------- | ----------------------------------------- | -------------------------------------- |
 | ![김민지](https://github.com/minzyee.png) | ![전재완](https://github.com/wantop1.png) | ![정혜인](https://github.com/Hyen636.png) | ![안승지](https://github.com/s-ja.png) |
-| 팀장                                      | 팀원                                      | 팀원                                      | 팀원                                   |
+| <div align="center">팀장</div>            | <div align="center">팀원</div>            | <div align="center">팀원</div>            | <div align="center">팀원</div>         |
 
 ## Daily Scrum
 
