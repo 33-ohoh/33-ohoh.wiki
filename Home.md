@@ -52,7 +52,7 @@
 
 </div>
 
-### Tech Stacks
+## Tech Stacks
 
 - Front-end: Next.js + TypeScript
 - Back-end: 제공되는 API
