@@ -33,3 +33,8 @@ export default Test;
 - 변수명은 camelCase를 사용합니다.
 - 이름을 통해 쓰임새를 알 수 있도록 합니다. (20자 미만, 직관적이게)
 - boolean 타입의 경우, is 또는 has 접두사를 사용합니다. (ex. `isCustomer`, `hasProduct`)
+- 이미지 이름은 피그마 디자인 파일명 기준으로 작성합니다.
+  - 공통 이미지 : `public/image/common`
+  - 페이지 내 이미지 : `public/image/페이지명`
+  - 공통 아이콘 : `public/icon/common`
+  - 페이지 내 아이콘 : `public/icon/페이지명`
