@@ -10,7 +10,7 @@
 - [코드 스타일 및 컨벤션](https://github.com/33-ohoh/33-ohoh/wiki/CodeConvention)
 - [커밋 컨벤션](https://github.com/33-ohoh/33-ohoh/wiki/CommitConvention)
 - [브랜치 전략](https://github.com/33-ohoh/33-ohoh/wiki/BranchStrategy)
-- [애자일 프로세스](https://github.com/33-ohoh/33-ohoh/wiki/Agile)
+<!-- - [애자일 프로세스](https://github.com/33-ohoh/33-ohoh/wiki/Agile) -->
 
 ## 설계 문서
 

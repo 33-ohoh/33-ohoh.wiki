@@ -25,7 +25,7 @@
 | ![김민지](https://github.com/minzyee.png) | ![전재완](https://github.com/wantop1.png) | ![정혜인](https://github.com/Hyen636.png) | ![안승지](https://github.com/s-ja.png) |
 | <div align="center">팀장</div>            | <div align="center">팀원</div>            | <div align="center">팀원</div>            | <div align="center">팀원</div>         |
 
-## Daily Scrum
+<!-- ## Daily Scrum
 
 ### 2023.01
 
@@ -42,7 +42,7 @@
 |     |     |     |     |  1  |  2  |  3  |
 |  4  |  5  |  6  |  7  |  8  |  9  | 10  |
 | 11  | 12  | 13  | 14  | 15  | 16  | 17  |
-| 18  |     |     |     |     |     |     |
+| 18  |     |     |     |     |     |     | -->
 
 ## Weekly Sprint Discussion
 
